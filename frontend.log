@@ -1,0 +1,48 @@
+10.12.232.134 - - [27/Sep/2025 06:03:34] "GET / HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:03:34] "GET /static/css/main.70d2ef52.css HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:03:34] "GET /static/js/main.6577179e.js HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:05:13] "GET / HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:05:13] "GET /static/css/main.70d2ef52.css HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:05:13] "GET /static/js/main.6577179e.js HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:08:08] "GET / HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:08:09] "GET /static/css/main.70d2ef52.css HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:08:09] "GET /static/js/main.6577179e.js HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:08:11] code 404, message File not found
+10.12.232.134 - - [27/Sep/2025 06:08:11] "GET /favicon.ico HTTP/1.1" 404 -
+10.12.232.134 - - [27/Sep/2025 06:08:11] code 404, message File not found
+10.12.232.134 - - [27/Sep/2025 06:08:11] "GET /favicon.ico HTTP/1.1" 404 -
+10.12.232.134 - - [27/Sep/2025 06:08:12] code 404, message File not found
+10.12.232.134 - - [27/Sep/2025 06:08:12] "GET /favicon.ico HTTP/1.1" 404 -
+10.12.232.134 - - [27/Sep/2025 06:08:19] "GET /static/js/164.0498fdbc.chunk.js HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:08:19] "GET /static/js/815.dc3d613d.chunk.js HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:08:36] code 404, message File not found
+10.12.232.134 - - [27/Sep/2025 06:08:36] "GET /favicon.ico HTTP/1.1" 404 -
+10.12.232.134 - - [27/Sep/2025 06:09:25] "GET / HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:09:26] "GET /static/css/main.70d2ef52.css HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:09:26] "GET /static/js/main.6577179e.js HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:09:37] "GET /static/js/164.0498fdbc.chunk.js HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:09:37] "GET /static/js/815.dc3d613d.chunk.js HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:09:43] code 404, message File not found
+10.12.232.134 - - [27/Sep/2025 06:09:43] "GET /surah/1 HTTP/1.1" 404 -
+10.12.232.134 - - [27/Sep/2025 06:09:46] code 404, message File not found
+10.12.232.134 - - [27/Sep/2025 06:09:46] "GET /surah/1 HTTP/1.1" 404 -
+10.12.232.134 - - [27/Sep/2025 06:09:51] code 404, message File not found
+10.12.232.134 - - [27/Sep/2025 06:09:51] "GET /app HTTP/1.1" 404 -
+10.12.232.134 - - [27/Sep/2025 06:10:12] "GET / HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:10:12] "GET /static/js/main.6577179e.js HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:10:12] "GET /static/css/main.70d2ef52.css HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:10:23] "GET /static/js/815.dc3d613d.chunk.js HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:10:23] "GET /static/js/164.0498fdbc.chunk.js HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:10:33] code 404, message File not found
+10.12.232.134 - - [27/Sep/2025 06:10:33] "GET /favicon.ico HTTP/1.1" 404 -
+10.12.232.134 - - [27/Sep/2025 06:13:22] code 404, message File not found
+10.12.232.134 - - [27/Sep/2025 06:13:22] "GET /app HTTP/1.1" 404 -
+10.12.232.134 - - [27/Sep/2025 06:13:26] code 404, message File not found
+10.12.232.134 - - [27/Sep/2025 06:13:26] "GET /surah/2 HTTP/1.1" 404 -
+10.12.232.134 - - [27/Sep/2025 06:14:27] "GET / HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:14:28] "GET /static/js/main.6577179e.js HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:14:28] "GET /static/css/main.70d2ef52.css HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:14:44] "GET /static/js/815.dc3d613d.chunk.js HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:14:44] "GET /static/js/164.0498fdbc.chunk.js HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:20:18] "GET /static/js/164.0498fdbc.chunk.js HTTP/1.1" 200 -
+10.12.232.134 - - [27/Sep/2025 06:20:18] "GET /static/js/815.dc3d613d.chunk.js HTTP/1.1" 200 -
